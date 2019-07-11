@@ -1,8 +1,17 @@
+
+***
+
 # ![UNIVPM_Logo](https://www.unidformazione.com/wp-content/uploads/2018/05/UniVpm-Universita-Politecnica-delle-Marche.jpg)
 
-## **Corso di laurea in Ingegneria Informatica e dell'automazione**
+# **Corso di laurea in Ingegneria Informatica e dell'automazione**
 
 * Esame di Programmazione ad oggetti
+
+***
+
+### Componenti del gruppo:
+* Perozzi Matteo
+* Zamponi Ettore
 
 ### Particolarità del progetto:
 
