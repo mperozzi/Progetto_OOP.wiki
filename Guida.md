@@ -4,4 +4,5 @@
 
 oppure 
 
+Cliccare sul seguente link -->
 [link per accedere alla pagina html di documentazione del progetto](JavaDOC\html\index.html)
