@@ -15,7 +15,7 @@
 
 ### Particolarità del progetto:
 
-* Scopo: Dato un file JSON, effettuare il parsing e ricavare il link per scaricare il file CSV contenente il dataset da elaborare.
+* Scopo: Tramite springboot app, dato un file JSON, effettuare il parsing e ricavare il link per scaricare il file CSV contenente il dataset da elaborare. Dopodiché implementare una serie di filtri da applicare sul dataset e invocare tramite apirest-get.
 
 * Linguaggio di programmazione: Java.
 
