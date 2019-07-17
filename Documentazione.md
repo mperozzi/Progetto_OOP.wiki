@@ -3,5 +3,6 @@
 2. Aprire la directory html
 3. Il link alla pagina web che riporta la documentazione del progetto è index.html
  
+RIFERIMENTO ALLA DIRECTORY:  https://github.com/mperozzi/Progetto_OOP/blob/master/JavaDOC/html
 
-(https://github.com/mperozzi/Progetto_OOP/blob/master/JavaDOC/html/index.html)
+RIFERIMENTO ALL FILE HTML:  https://github.com/mperozzi/Progetto_OOP/blob/master/JavaDOC/html/index.html
