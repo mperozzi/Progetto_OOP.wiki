@@ -1,18 +1,3 @@
-## Filtri implementati
-### Filtri logici
-* AND : `$and`
-* OR : `$or`
-* NOT : `$not`
-
-### Filtri condizionali
-* MAGGIORE (>) : `$gt`
-* MAGGIORE UGUALE (>=) : `$gte`
-* MINORE (<) : `$lt`
-* MINORE UGUALE (<=) : `$lte`
-* COMPRESO TRA (>=value<=) : `$bt`
-
-***
- 
 ## Tabella dei rooth path per API REST GET
 * `/getalldata` --> Per restituire un JSON con tutti i dati del dataset organizzati
 * `/getmetadata` --> Per restituire un JSON con i metadati
@@ -20,14 +5,16 @@
 * `/conditionalfilter/operatore?field=campo numerico del dataset&value=valore sul quale effettuare l'operazione` --> Per applicare i filtri condizionali maggiore, maggiore uguale, minore e minore uguale
 * `/conditionalfilter/operatore?field=campo numerico del dataset&value=valore sul quale effettuare l'operazione&value2=altro valore sul quale effettuare l'operazione` --> Per applicare il filtro condizionale compreso tra 
 * `/stats/campo numerico del dataset sul quale effettuare la statistica` --> Per ottenere le statistiche complete di un determinato campo
-* `/stats/statistica desiderata/campo sul quale effettuare la statistica` ---> Per ottenere la singola statistica di un determinato campo
+* `/singlestats/campo sul quale effettuare la statistica/statistica desiderata` ---> Per ottenere la singola statistica di un determinato campo
 * `/get/campo del dataset` --> Per ottenere i valori di un determinato campo della tabella
+* /countocc/campo del dataset/valore del campo che si vuole contare -->  Per contare quante occorrenze di un determinato valore ci sono all'interno di un campo
 
 ***
 
 ## Statistiche
 
 `http://localhost:8080/stats/ver`
+
 
 {
     "count: ": 96,
@@ -43,6 +30,7 @@
 
 `http://localhost:8080/singlestats/ver/avg`
 
+
 {
     "avg: ": 1.4052085,
     "field: ": "ver"
@@ -52,12 +40,29 @@
 
 `http://localhost:8080/countocc/indicator_type_code/"COMMON_RES"`
 
+
 {
     "countocc: ": 94,
     "field: ": "indicator_type_code"
 }
 
 
+***
+
+## Filtri implementati
+### Filtri logici
+* AND : `$and`
+* OR : `$or`
+* NOT : `$not`
+
+### Filtri condizionali
+* MAGGIORE (>) : `$gt`
+* MAGGIORE UGUALE (>=) : `$gte`
+* MINORE (<) : `$lt`
+* MINORE UGUALE (<=) : `$lte`
+* COMPRESO TRA (>=value<=) : `$bt`
+
+***
 
 ## Esempi di filtri
 
