@@ -25,6 +25,21 @@
 
 ***
 
+## Statistiche
+
+`http://localhost:8080/stats/ver`
+
+{
+    "count: ": 96,
+    "devstd: ": 0.2927490938741712,
+    "avg: ": 1.4052085,
+    "max: ": 2.2,
+    "min: ": 1.2,
+    "field: ": "ver",
+    "sum: ": 134.90001
+}
+
+
 
 ## Esempi di filtri
 
