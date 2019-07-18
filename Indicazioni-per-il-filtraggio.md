@@ -39,6 +39,24 @@
     "sum: ": 134.90001
 }
 
+***
+
+`http://localhost:8080/singlestats/ver/avg`
+
+{
+    "avg: ": 1.4052085,
+    "field: ": "ver"
+}
+
+***
+
+`http://localhost:8080/countocc/indicator_type_code/"COMMON_RES"`
+
+{
+    "countocc: ": 94,
+    "field: ": "indicator_type_code"
+}
+
 
 
 ## Esempi di filtri
