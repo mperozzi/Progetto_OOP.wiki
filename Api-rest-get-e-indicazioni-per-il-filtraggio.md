@@ -15,36 +15,37 @@
 
 `http://localhost:8080/stats/ver`
 
+    {
+        "count: ": 96,
+        "devstd: ": 0.2927490938741712,
+        "avg: ": 1.4052085,
+        "max: ": 2.2,
+        "min: ": 1.2,
+        "field: ": "ver",
+        "sum: ": 134.90001
+    }
 
-{
-    "count: ": 96,
-    "devstd: ": 0.2927490938741712,
-    "avg: ": 1.4052085,
-    "max: ": 2.2,
-    "min: ": 1.2,
-    "field: ": "ver",
-    "sum: ": 134.90001
-}
 
 ***
 
 `http://localhost:8080/singlestats/ver/avg`
 
 
-{
-    "avg: ": 1.4052085,
-    "field: ": "ver"
-}
+    {
+        "avg: ": 1.4052085,
+        "field: ": "ver"
+    }
+
 
 ***
 
 `http://localhost:8080/countocc/indicator_type_code/"COMMON_RES"`
 
 
-{
-    "countocc: ": 94,
-    "field: ": "indicator_type_code"
-}
+    {
+        "countocc: ": 94,
+        "field: ": "indicator_type_code"
+    }
 
 
 ***
