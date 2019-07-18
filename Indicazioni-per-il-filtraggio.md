@@ -152,6 +152,88 @@
 
 ***
 
+`http://localhost:8080/logicalfilter/$or?field1=ver&value1=2&field2=ms&value2="UK"`
+
+
+    {
+        "ms": "\"UK\"",
+        "ms_name": "\"United Kingdom\"",
+        "cci": "\"2014UK06RDRP002\"",
+        "ver": 2.0,
+        "title": "\"Northern Ireland - Rural Development\"",
+        "fund": "\"EAFRD\"",
+        "indicator_type_code": "\"COMMON_RES\"",
+        "ind_code": "\"RI_1C_nb_part_train\"",
+        "ind_group_code": "\"RI_1C_nb_part_train\"",
+        "indicator_short_name": "\"Training\"",
+        "indicator_long_name": "\"Participants trained\"",
+        "to": 10,
+        "to_short": "\"Educational & Vocational Training\"",
+        "priority_code": "\"P1\"",
+        "investment_priority": "\"VOID\"",
+        "measure_code": "\"VOID\"",
+        "focus_area_code": "\"1C\"",
+        "target_value": 29500,
+        "measurement_unit": "\"participants\"",
+        "nominator": 29500,
+        "denominator": "",
+        "is_division": "\"N\"",
+        "year": 2015,
+        "ir_ver": 2015.0,
+        "forecast_value": "",
+        "forecast_nominator": "",
+        "forecast_denominator": "",
+        "implemented_value": "\"0\"",
+        "implemented_nominator": "\"0\"",
+        "implemented_denominator": "",
+        "visualize_by_to": "\"Y\"",
+        "visualize_by_ms": "\"Y\"",
+        "ms_op_coverage": "\"Y\"",
+        "finance_coverage": "\"Y\"",
+        "ind_group_name": "\"Y\""
+    },
+    {
+        "ms": "\"UK\"",
+        "ms_name": "\"United Kingdom\"",
+        "cci": "\"2014UK06RDRP004\"",
+        "ver": 1.3,
+        "title": "\"Wales - Rural Development\"",
+        "fund": "\"EAFRD\"",
+        "indicator_type_code": "\"COMMON_RES\"",
+        "ind_code": "\"RI_1C_nb_part_train\"",
+        "ind_group_code": "\"RI_1C_nb_part_train\"",
+        "indicator_short_name": "\"Training\"",
+        "indicator_long_name": "\"Participants trained\"",
+        "to": 10,
+        "to_short": "\"Educational & Vocational Training\"",
+        "priority_code": "\"P1\"",
+        "investment_priority": "\"VOID\"",
+        "measure_code": "\"VOID\"",
+        "focus_area_code": "\"1C\"",
+        "target_value": 13000,
+        "measurement_unit": "\"participants\"",
+        "nominator": 13000,
+        "denominator": "",
+        "is_division": "\"N\"",
+        "year": 2015,
+        "ir_ver": 2015.1,
+        "forecast_value": "",
+        "forecast_nominator": "",
+        "forecast_denominator": "",
+        "implemented_value": "\"0\"",
+        "implemented_nominator": "\"0\"",
+        "implemented_denominator": "",
+        "visualize_by_to": "\"Y\"",
+        "visualize_by_ms": "\"Y\"",
+        "ms_op_coverage": "\"Y\"",
+        "finance_coverage": "\"Y\"",
+        "ind_group_name": "\"Y\""
+    }
+
+
+***
+
+
 `http://localhost:8080/conditionalfilter/$gt?field=ver&value=2.1`
 
     {
@@ -302,4 +384,12 @@
         "finance_coverage": null,
         "ind_group_name": null
     }
+
+
+***
+
+
+
+
+***
 
